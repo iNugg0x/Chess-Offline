@@ -1,4 +1,4 @@
-# ♞ Xadrez Offline
+# ♞ Chess Offline
 
 Offline chess with Stockfish: play bots or a friend and review your games, all in a single file.
 
